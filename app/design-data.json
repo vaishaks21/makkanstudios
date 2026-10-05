@@ -1,0 +1,616 @@
+{
+  "width": 3874,
+  "height": 13883,
+  "layers": [
+    {
+      "id": 66,
+      "x": 240,
+      "y": 2316,
+      "w": 31,
+      "h": 31,
+      "text": "Vector",
+      "src": "/design/66.svg"
+    },
+    {
+      "id": 32,
+      "x": 241,
+      "y": 4439,
+      "w": 3392,
+      "h": 19,
+      "text": "CHAPTER 1",
+      "src": "/design/32.svg"
+    },
+    {
+      "id": 33,
+      "x": 241,
+      "y": 6549,
+      "w": 3392,
+      "h": 19,
+      "text": "CHAPTER 2",
+      "src": "/design/33.svg"
+    },
+    {
+      "id": 34,
+      "x": 241,
+      "y": 8659,
+      "w": 3392,
+      "h": 19,
+      "text": "CHAPTER 3",
+      "src": "/design/34.svg"
+    },
+    {
+      "id": 35,
+      "x": 241,
+      "y": 10769,
+      "w": 3392,
+      "h": 19,
+      "text": "CHAPTER 4",
+      "src": "/design/35.svg"
+    },
+    {
+      "id": 140,
+      "x": 33.5,
+      "y": 24,
+      "w": 3807,
+      "h": 2353,
+      "text": "Frame 141",
+      "color": "#000000"
+    },
+    {
+      "id": 41,
+      "x": 153.0,
+      "y": 28,
+      "w": 231,
+      "h": 130,
+      "text": "Logo Yellow 1",
+      "src": "/design/41.webp",
+      "href": "#top"
+    },
+    {
+      "id": 28,
+      "x": 1304.0,
+      "y": 78.5,
+      "w": 241,
+      "h": 29,
+      "text": "MOVIE POSTERS",
+      "src": "/design/28.svg",
+      "href": "/posters"
+    },
+    {
+      "id": 38,
+      "x": 1765.0,
+      "y": 78.5,
+      "w": 185,
+      "h": 29,
+      "text": "OUR STUFFS",
+      "src": "/design/38.svg",
+      "href": "#work"
+    },
+    {
+      "id": 37,
+      "x": 2170.0,
+      "y": 78.5,
+      "w": 295,
+      "h": 29,
+      "text": "BEHIND THE CLAWS",
+      "src": "/design/37.svg",
+      "href": "#services"
+    },
+    {
+      "id": 39,
+      "x": 2685.0,
+      "y": 78.5,
+      "w": 157,
+      "h": 29,
+      "text": "SAY MEOW",
+      "src": "/design/39.svg",
+      "href": "#contact"
+    },
+    {
+      "id": 61,
+      "x": 145.0,
+      "y": 185,
+      "w": 3613,
+      "h": 9.094947017729282e-13,
+      "text": "Line 4",
+      "src": "/design/61.svg"
+    },
+    {
+      "id": 46,
+      "x": 145.0,
+      "y": 549,
+      "w": 255,
+      "h": 48,
+      "text": "AD FILMS ",
+      "src": "/design/46.svg"
+    },
+    {
+      "id": 45,
+      "x": 619.0,
+      "y": 549,
+      "w": 203,
+      "h": 48,
+      "text": "DESIGN ",
+      "src": "/design/45.svg"
+    },
+    {
+      "id": 44,
+      "x": 1041.0,
+      "y": 549,
+      "w": 315,
+      "h": 48,
+      "text": "MARKETING ",
+      "src": "/design/44.svg"
+    },
+    {
+      "id": 60,
+      "x": 153.0,
+      "y": 609,
+      "w": 1917,
+      "h": 716,
+      "text": "STORIES\nWITH CLAWS",
+      "src": "/design/60.svg"
+    },
+    {
+      "id": 49,
+      "x": 145.0,
+      "y": 1435,
+      "w": 1300,
+      "h": 152,
+      "text": "We turn a little curiosity into a big impression.\u2028Welcome to Makkan Studios ",
+      "src": "/design/49.svg"
+    },
+    {
+      "id": 18,
+      "x": 145.0,
+      "y": 1733,
+      "w": 398,
+      "h": 92,
+      "text": "SCRATCH MARKS",
+      "src": "/design/18.svg",
+      "href": "showreel"
+    },
+    {
+      "id": 15,
+      "x": 656.0,
+      "y": 1733,
+      "w": 398,
+      "h": 92,
+      "text": "SAY MEOW",
+      "src": "/design/15.svg",
+      "href": "#contact"
+    },
+    {
+      "id": 59,
+      "x": 2086.0,
+      "y": 193,
+      "w": 1542,
+      "h": 1918,
+      "text": "cat 3",
+      "src": "/design/59.webp"
+    },
+    {
+      "id": 36,
+      "x": 1871.5,
+      "y": 2185,
+      "w": 131,
+      "h": 19,
+      "text": "MY PURR-FOLIO",
+      "src": "/design/36.svg",
+      "href": "#films"
+    },
+    {
+      "id": 62,
+      "x": 41.5,
+      "y": 2233,
+      "w": 3791,
+      "h": 0,
+      "text": "Line 5",
+      "src": "/design/62.svg"
+    },
+    {
+      "id": 31,
+      "x": 41.5,
+      "y": 2273,
+      "w": 295,
+      "h": 19,
+      "text": "SCROLL. I\u2019VE GOT A STORY FOR YOU",
+      "src": "/design/31.svg",
+      "href": "#films"
+    },
+    {
+      "id": 47,
+      "x": 33.5,
+      "y": 2377,
+      "w": 3807,
+      "h": 64,
+      "text": "Frame 93",
+      "color": "#fbb604"
+    },
+    {
+      "id": 48,
+      "x": 1680.5,
+      "y": 2385,
+      "w": 513,
+      "h": 48,
+      "text": "MORE MEOWS.  LESS BLAH",
+      "src": "/design/48.svg"
+    },
+    {
+      "id": 147,
+      "x": 33.5,
+      "y": 2441,
+      "w": 3807,
+      "h": 2833,
+      "text": "Frame 145",
+      "color": "#171815",
+      "anchor": "films"
+    },
+    {
+      "id": 19,
+      "x": 175.5,
+      "y": 2620,
+      "w": 1491,
+      "h": 478,
+      "text": "BEFORE FILM\nTHE FIRST FEELINGS",
+      "src": "/design/19.svg"
+    },
+    {
+      "id": 67,
+      "x": 167.5,
+      "y": 3315,
+      "w": 1079,
+      "h": 1349,
+      "text": "F1 2",
+      "src": "/design/67.webp",
+      "href": "/posters"
+    },
+    {
+      "id": 68,
+      "x": 1405.5,
+      "y": 3315,
+      "w": 1079,
+      "h": 1349,
+      "text": "RP main 2",
+      "src": "/design/68.webp",
+      "href": "/posters"
+    },
+    {
+      "id": 69,
+      "x": 2643.5,
+      "y": 3315,
+      "w": 1012,
+      "h": 1349,
+      "text": "8 2",
+      "src": "/design/69.webp",
+      "href": "/posters"
+    },
+    {
+      "id": 16,
+      "x": 1738.0,
+      "y": 4881,
+      "w": 398,
+      "h": 92,
+      "text": "EYES WIDE",
+      "src": "/design/16.svg",
+      "href": "/posters"
+    },
+    {
+      "id": 104,
+      "x": 33.5,
+      "y": 5274,
+      "w": 3807,
+      "h": 3001,
+      "text": "Frame 112",
+      "color": "#fbb604",
+      "anchor": "work"
+    },
+    {
+      "id": 20,
+      "x": 144.5,
+      "y": 5619.5,
+      "w": 1171,
+      "h": 478,
+      "text": "LOOK WHAT WE\nDRAGGED IN",
+      "src": "/design/20.svg"
+    },
+    {
+      "id": 71,
+      "x": 2864.5,
+      "y": 5274,
+      "w": 873,
+      "h": 1169,
+      "text": "upscale_into_4K_2K_20260929093008 2",
+      "src": "/design/71.webp"
+    },
+    {
+      "id": 12,
+      "x": 136.5,
+      "y": 6445,
+      "w": 1132,
+      "h": 1509,
+      "text": "p3 2",
+      "src": "/design/12.webp",
+      "href": "/work#campaigns"
+    },
+    {
+      "id": 13,
+      "x": 1334.5,
+      "y": 6445,
+      "w": 1131,
+      "h": 1509,
+      "text": "P1 2",
+      "src": "/design/13.webp",
+      "href": "/work#campaigns"
+    },
+    {
+      "id": 14,
+      "x": 2531.5,
+      "y": 6443,
+      "w": 1133,
+      "h": 1511,
+      "text": "p1_1 2",
+      "src": "/design/14.webp",
+      "href": "/work#campaigns"
+    },
+    {
+      "id": 116,
+      "x": 33.5,
+      "y": 8275,
+      "w": 3787,
+      "h": 2239,
+      "text": "Frame 124",
+      "color": "#171815",
+      "anchor": "services"
+    },
+    {
+      "id": 22,
+      "x": 280.5,
+      "y": 8473.5,
+      "w": 1281,
+      "h": 478,
+      "text": "HOW AN IDEA\nGETS ITS CLAWS.",
+      "src": "/design/22.svg"
+    },
+    {
+      "id": 24,
+      "x": 272.5,
+      "y": 9085.5,
+      "w": 272,
+      "h": 239,
+      "text": "01",
+      "src": "/design/24.svg"
+    },
+    {
+      "id": 51,
+      "x": 619.5,
+      "y": 9110.5,
+      "w": 1300,
+      "h": 76,
+      "text": "AD FILMS  & STORYTELLING",
+      "src": "/design/51.svg"
+    },
+    {
+      "id": 52,
+      "x": 619.5,
+      "y": 9213.5,
+      "w": 1300,
+      "h": 86,
+      "text": "Ideas with a beginning, a feeling, and a reason\nto remember your brand",
+      "src": "/design/52.svg"
+    },
+    {
+      "id": 25,
+      "x": 272.5,
+      "y": 9418.5,
+      "w": 272,
+      "h": 239,
+      "text": "02",
+      "src": "/design/25.svg"
+    },
+    {
+      "id": 56,
+      "x": 619.5,
+      "y": 9452.0,
+      "w": 1300,
+      "h": 76,
+      "text": "MOVIE POSTER DESIGNS",
+      "src": "/design/56.svg"
+    },
+    {
+      "id": 53,
+      "x": 619.5,
+      "y": 9538.0,
+      "w": 1300,
+      "h": 86,
+      "text": "The atmosphere tension, and soul of a film. \nAll in one frame",
+      "src": "/design/53.svg"
+    },
+    {
+      "id": 26,
+      "x": 272.5,
+      "y": 9751.5,
+      "w": 272,
+      "h": 239,
+      "text": "03",
+      "src": "/design/26.svg"
+    },
+    {
+      "id": 57,
+      "x": 619.5,
+      "y": 9790.0,
+      "w": 1300,
+      "h": 76,
+      "text": "SOCIAL & MARKETING CREATIVES",
+      "src": "/design/57.svg"
+    },
+    {
+      "id": 54,
+      "x": 619.5,
+      "y": 9866.0,
+      "w": 1300,
+      "h": 86,
+      "text": "Campaign concepts and instagram visuals with\nsomething to say",
+      "src": "/design/54.svg"
+    },
+    {
+      "id": 27,
+      "x": 272.5,
+      "y": 10084.5,
+      "w": 272,
+      "h": 239,
+      "text": "04",
+      "src": "/design/27.svg"
+    },
+    {
+      "id": 58,
+      "x": 618.5,
+      "y": 10118.0,
+      "w": 1300,
+      "h": 76,
+      "text": "BRANDING & VISUAL THINKING",
+      "src": "/design/58.svg"
+    },
+    {
+      "id": 55,
+      "x": 618.5,
+      "y": 10204.0,
+      "w": 1300,
+      "h": 86,
+      "text": "A distinct point of view, from the first ideas to\nthe final details",
+      "src": "/design/55.svg"
+    },
+    {
+      "id": 70,
+      "x": 2098.5,
+      "y": 8401,
+      "w": 1483,
+      "h": 1987,
+      "text": "upscale_into_4K_2K_20260929092943 2",
+      "src": "/design/70.webp"
+    },
+    {
+      "id": 122,
+      "x": 33.5,
+      "y": 10514,
+      "w": 3807,
+      "h": 2205,
+      "text": "Frame 130",
+      "color": "#fbb604",
+      "anchor": "contact"
+    },
+    {
+      "id": 21,
+      "x": 338.0,
+      "y": 10891,
+      "w": 1195,
+      "h": 717,
+      "text": "YOUR IDEA.\nOUR HOOMANS.\nMY APPROVAL",
+      "src": "/design/21.svg"
+    },
+    {
+      "id": 50,
+      "x": 330.0,
+      "y": 11679,
+      "w": 1308,
+      "h": 152,
+      "text": "Got a launch, a film, or a beautifully weird brief?\nCome on. Let\u2019s make a good story ",
+      "src": "/design/50.svg"
+    },
+    {
+      "id": 17,
+      "x": 338.0,
+      "y": 11954,
+      "w": 568,
+      "h": 92,
+      "text": "Tell us what you\u2019re plotting",
+      "src": "/design/17.svg",
+      "href": "mailto:makkanstudios2026@gmail.com"
+    },
+    {
+      "id": 73,
+      "x": 330.0,
+      "y": 12169,
+      "w": 1153,
+      "h": 77,
+      "text": "makkanstudios2026@gmail.com",
+      "src": "/design/73.svg",
+      "href": "mailto:makkanstudios2026@gmail.com"
+    },
+    {
+      "id": 74,
+      "x": 330.0,
+      "y": 12273,
+      "w": 1153,
+      "h": 77,
+      "text": "+916282515231",
+      "src": "/design/74.svg",
+      "href": "tel:+916282515231"
+    },
+    {
+      "id": 72,
+      "x": 2044.0,
+      "y": 10611.5,
+      "w": 1500,
+      "h": 2010,
+      "text": "Close_eyes_change_pomgrante_coconut_202607182116 2",
+      "src": "/design/72.webp"
+    },
+    {
+      "id": 169,
+      "x": 24,
+      "y": 12733,
+      "w": 3826,
+      "h": 1146,
+      "text": "Frame 149",
+      "color": "#171815"
+    },
+    {
+      "id": 126,
+      "x": 599.5,
+      "y": 12949.5,
+      "w": 2675,
+      "h": 358,
+      "text": "FOLLOW MY WHISKERS.",
+      "src": "/design/126.svg"
+    },
+    {
+      "id": 75,
+      "x": 136.5,
+      "y": 13465.5,
+      "w": 365,
+      "h": 205,
+      "text": "Logo white 2",
+      "src": "/design/75.webp",
+      "href": "#top"
+    },
+    {
+      "id": 30,
+      "x": 676.5,
+      "y": 13544.0,
+      "w": 840,
+      "h": 48,
+      "text": "MADE OF STORIES. AND A LITTLE CAT HAIR.",
+      "src": "/design/30.svg"
+    },
+    {
+      "id": 29,
+      "x": 2257.5,
+      "y": 13544.0,
+      "w": 475,
+      "h": 48,
+      "text": "2026 MAKKAN STUDIOS",
+      "src": "/design/29.svg"
+    },
+    {
+      "id": 165,
+      "x": 3473.5,
+      "y": 13544.0,
+      "w": 264,
+      "h": 48,
+      "text": "BACK TO TOP",
+      "src": "/design/165.svg",
+      "href": "#top"
+    }
+  ]
+}
