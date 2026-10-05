@@ -32,3 +32,7 @@ pnpm build
 This project uses React with the Vinext App Router and Vite. Desktop lettering is supplied as SVG outlines for fidelity to the Figma file. Mobile copy uses the included font subsets.
 
 Dependencies, generated builds, caches, and Git history are excluded from this ZIP. The live website is unchanged.
+
+## Motion update
+
+app/MotionEffects.tsx adds scroll reveals and reading progress. globals.css includes mascot motion, poster hover effects, and reduced-motion support. The EYES WIDE viewer supports Previous/Next buttons and left/right arrow keys. No additional animation dependencies are required.

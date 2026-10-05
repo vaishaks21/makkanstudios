@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import MotionEffects from "./MotionEffects";
 
 export const metadata: Metadata = {
   title: "Makkan Studios — Stories With Claws",
@@ -20,7 +21,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className="antialiased">{children}</body>
+      <body className="antialiased">{children}<MotionEffects /></body>
     </html>
   );
 }
