@@ -1,7 +1,130 @@
 "use client";
 import { useState } from 'react';
 import Link from 'next/link';
-import { Dialog, DialogContent, DialogTitle } from '@/components/ui/dialog';
-const films=[['F1.webp','How to Kill a Mosquito'],['RP main.webp','Repleh Snatas'],['8.webp','Oorvi'],['poster.jpg','Beyond the Veil'],['poster_main.jpg','Mann Beau'],['3.jpg','Oorvi — silhouette'],['10.jpg','Oorvi — character'],['Fourthone.jpg','Fourth One'],['RP_3.jpg','Repleh Snatas — character']];
-const campaigns=[['p3.webp','Ruchi campaign'],['P1.webp','Ruchi product creative'],['p1_1.webp','3D custom printing']];
-export default function Work(){const [selected,setSelected]=useState<string[]|null>(null);return <main className="gallery-page"><header className="gallery-header"><Link href="/"><img className="logo" src="/assets/Logo Yellow.webp" alt="Makkan Studios"/></Link><Link href="/">BACK TO HOME</Link></header><h1 className="sr-only">Our movie posters and campaigns</h1><div className="gallery-grid">{films.map(p=><button key={p[0]} onClick={()=>setSelected(p)} aria-label={'View '+p[1]}><img src={'/assets/'+p[0]} alt={p[1]} loading="lazy"/></button>)}</div><section id="campaigns"><h2>LOOK WHAT WE DRAGGED IN</h2><div className="gallery-grid">{campaigns.map(p=><button key={p[0]} onClick={()=>setSelected(p)} aria-label={'View '+p[1]}><img src={'/assets/'+p[0]} alt={p[1]} loading="lazy"/></button>)}</div></section><Link className="gallery-back" href="/">BACK TO HOME</Link><Dialog open={!!selected} onOpenChange={v=>{if(!v)setSelected(null)}}><DialogContent aria-describedby={undefined} className="poster-dialog"><DialogTitle>{selected?.[1]}</DialogTitle>{selected&&<img src={'/assets/'+selected[0]} alt={selected[1]}/>}</DialogContent></Dialog></main>}
+import LightboxViewer from '@/components/gallery/LightboxViewer';
+import { FloatingWhatsAppButton, StudioFooter } from '@/components/sections/StudioShowcase';
+import { CAMPAIGN_CREATIVES, WORK_FILMS, type PosterItem } from '@/data/site-content';
+
+type FilterTab = 'all' | 'films' | 'campaigns';
+
+export default function Work() {
+  const [viewer, setViewer] = useState<{ list: PosterItem[]; index: number } | null>(null);
+  const [filter, setFilter] = useState<FilterTab>('all');
+
+  return (
+    <>
+      <main className="gallery-page">
+        <header className="gallery-header">
+          <Link href="/" aria-label="Makkan Studios home">
+            <img className="logo" src="/assets/Logo Yellow.webp" alt="Makkan Studios" />
+          </Link>
+          <div className="gallery-filter-tabs" role="tablist" aria-label="Filter portfolio work">
+            <button
+              type="button"
+              role="tab"
+              aria-selected={filter === 'all'}
+              className={`filter-tab ${filter === 'all' ? 'is-active' : ''}`}
+              onClick={() => setFilter('all')}
+            >
+              ALL ({WORK_FILMS.length + CAMPAIGN_CREATIVES.length})
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={filter === 'films'}
+              className={`filter-tab ${filter === 'films' ? 'is-active' : ''}`}
+              onClick={() => setFilter('films')}
+            >
+              MOVIE POSTERS ({WORK_FILMS.length})
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={filter === 'campaigns'}
+              className={`filter-tab ${filter === 'campaigns' ? 'is-active' : ''}`}
+              onClick={() => setFilter('campaigns')}
+            >
+              CAMPAIGNS ({CAMPAIGN_CREATIVES.length})
+            </button>
+          </div>
+          <div className="gallery-header-actions">
+            <Link className="gallery-nav-link" href="/posters">
+              EYES WIDE
+            </Link>
+            <Link className="gallery-nav-link" href="/">
+              BACK TO HOME
+            </Link>
+          </div>
+        </header>
+
+        <h1 className="sr-only">Our movie posters and campaigns</h1>
+
+        {filter !== 'campaigns' && (
+          <div className="gallery-grid">
+            {WORK_FILMS.map((item, index) => (
+              <button
+                key={item.file}
+                onClick={() => setViewer({ list: WORK_FILMS, index })}
+                aria-label={'View ' + item.title}
+                data-cursor="VIEW ↗"
+              >
+                <img
+                  src={'/assets/' + item.file}
+                  alt={item.title}
+                  loading={index < 3 ? 'eager' : 'lazy'}
+                />
+                <span className="poster-glare" aria-hidden="true" />
+                <span className="gallery-card-caption" aria-hidden="true">
+                  <span>{item.title}</span>
+                  <span>↗</span>
+                </span>
+              </button>
+            ))}
+          </div>
+        )}
+
+        {filter !== 'films' && (
+          <section id="campaigns">
+            <h2 className={filter === 'campaigns' ? 'mt-0!' : undefined}>
+              LOOK WHAT WE DRAGGED IN
+            </h2>
+            <div className="gallery-grid">
+              {CAMPAIGN_CREATIVES.map((item, index) => (
+                <button
+                  key={item.file}
+                  onClick={() => setViewer({ list: CAMPAIGN_CREATIVES, index })}
+                  aria-label={'View ' + item.title}
+                  data-cursor="CAMPAIGN ↗"
+                >
+                  <img src={'/assets/' + item.file} alt={item.title} loading="lazy" />
+                  <span className="poster-glare" aria-hidden="true" />
+                  <span className="gallery-card-caption" aria-hidden="true">
+                    <span>{item.title}</span>
+                    <span>↗</span>
+                  </span>
+                </button>
+              ))}
+            </div>
+          </section>
+        )}
+
+        <div className="gallery-footer-nav">
+          <Link className="gallery-back" href="/">
+            BACK TO HOME
+          </Link>
+        </div>
+
+        <LightboxViewer
+          items={viewer?.list ?? []}
+          index={viewer?.index ?? null}
+          onIndexChange={(next) =>
+            setViewer((curr) => (curr ? { ...curr, index: next } : null))
+          }
+          onClose={() => setViewer(null)}
+        />
+      </main>
+      <StudioFooter topHref="#top" filmsHref="/#desktop-originals" />
+      <FloatingWhatsAppButton />
+    </>
+  );
+}

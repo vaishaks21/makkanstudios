@@ -1,0 +1,172 @@
+:root {
+  --yellow: #fbb604;
+  --yellow-deep: #f2c100;
+  --ink: #171815;
+  --surface: #111210;
+  --surface-elevated: #1c1d19;
+  --background: #171815;
+  --foreground: #fff;
+  --border: #444;
+  --ring: #fbb604;
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --font-display: 'Barlow Condensed', MakkanCondensed, Impact, Arial, sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+  color-scheme: dark;
+}
+
+/* Self-hosted full-glyph web fonts */
+@font-face {
+  font-family: 'Barlow Condensed';
+  src: url('/fonts/barlow-condensed-600.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  src: url('/fonts/barlow-condensed-700.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Barlow Condensed';
+  src: url('/fonts/barlow-condensed-800.woff2') format('woff2');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/inter-var-latin.woff2') format('woff2');
+  font-weight: 300 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Brand glyph subsets for original Figma copy */
+@font-face {
+  font-family: MakkanLight;
+  src: url('/design/light.woff') format('woff');
+  font-display: swap;
+}
+@font-face {
+  font-family: MakkanMedium;
+  src: url('/design/medium.woff') format('woff');
+  font-display: swap;
+}
+@font-face {
+  font-family: MakkanSemibold;
+  src: url('/design/semibold.woff') format('woff');
+  font-display: swap;
+}
+@font-face {
+  font-family: MakkanThin;
+  src: url('/design/thin.woff') format('woff');
+  font-display: swap;
+}
+@font-face {
+  font-family: MakkanHeavy;
+  src: url('/design/heavy.woff') format('woff');
+  font-display: swap;
+}
+@font-face {
+  font-family: MakkanCondensed;
+  src: url('/design/condensed-heavy.woff') format('woff');
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 76px;
+  scrollbar-color: #3a382e #0a0a09;
+  scrollbar-width: thin;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a09;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3a382e;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--yellow);
+}
+
+::selection {
+  background: var(--yellow);
+  color: #000;
+}
+
+body {
+  margin: 0;
+  background: #000;
+  color: #fff;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--yellow);
+  outline-offset: 3px;
+}
+
+.work a:focus-visible,
+.work button:focus-visible,
+.contact a:focus-visible,
+.contact button:focus-visible {
+  outline-color: #000;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+main {
+  max-width: 1920px;
+  margin: auto;
+}

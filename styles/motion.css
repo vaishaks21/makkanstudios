@@ -1,0 +1,182 @@
+/* =========================================================
+   Motion System, Film Grain, Custom Cursor & Reduced Motion
+   ========================================================= */
+.reading-progress {
+  position: fixed;
+  inset: 0 0 auto;
+  height: 3px;
+  z-index: 50;
+  background: linear-gradient(90deg, #f2c100, #fbb604, #ffe07d);
+  box-shadow: 0 0 14px rgba(251, 182, 4, 0.55);
+  transform: scaleX(0);
+  transform-origin: left;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.film-grain {
+  position: fixed;
+  inset: 0;
+  z-index: 42;
+  pointer-events: none;
+  opacity: 0.028;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 180px 180px;
+}
+
+.motion-enabled .exact-layer.mascot-motion img {
+  transform-origin: 50% 15%;
+  animation: mascot-drift 6.5s ease-in-out infinite;
+  animation-play-state: paused;
+}
+
+.motion-enabled .exact-layer.mascot-motion.in-view img {
+  animation-play-state: running;
+}
+
+@keyframes mascot-drift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0) rotate(0.95deg);
+  }
+}
+
+.motion-enabled .mascot-mobile {
+  animation: mobile-mascot 7s ease-in-out infinite;
+  animation-play-state: paused;
+  transform-origin: 50% 20%;
+}
+
+.motion-enabled .mascot-mobile.in-view {
+  animation-play-state: running;
+}
+
+@keyframes mobile-mascot {
+  0%, 100% {
+    transform: translate3d(0, var(--parallax-y, 0px), 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(0, calc(var(--parallax-y, 0px) - 7px), 0) rotate(0.85deg);
+  }
+}
+
+.exact-layer.poster-motion img,
+.eyes-wide-grid img,
+.gallery-grid img,
+.poster img {
+  transition: transform 0.6s var(--ease-expo), filter 0.55s var(--ease-expo);
+}
+
+.reel-button,
+.hero-contact,
+.contact-pill,
+.outline-button,
+.eyes-wide-back,
+.gallery-back {
+  transition:
+    transform 0.25s var(--ease-expo),
+    box-shadow 0.3s var(--ease-expo),
+    background 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease;
+}
+
+.reel-button:active,
+.hero-contact:active,
+.contact-pill:active,
+.outline-button:active,
+.eyes-wide-back:active,
+.gallery-back:active {
+  transform: scale(0.97);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .exact-layer.poster-motion:hover img,
+  .eyes-wide-grid button:hover img,
+  .gallery-grid button:hover img,
+  .poster:hover img {
+    transform: scale(1.045);
+  }
+
+  .exact-layer.poster-motion:hover .layer-stage {
+    box-shadow: 0 24px 50px rgba(0, 0, 0, 0.72);
+  }
+
+  .poster:hover {
+    box-shadow: 0 18px 36px rgba(0, 0, 0, 0.55);
+  }
+
+  .exact-layer.button-motion:hover .layer-stage {
+    filter: brightness(1.1) drop-shadow(0 10px 22px rgba(251, 182, 4, 0.32));
+  }
+
+  .reel-button:hover,
+  .hero-contact:hover,
+  .contact-pill:hover,
+  .outline-button:hover,
+  .eyes-wide-back:hover,
+  .gallery-back:hover {
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.36);
+  }
+
+  .service:hover {
+    transform: translate3d(8px, 0, 0);
+    border-left-color: var(--yellow);
+    padding-left: 16px;
+    background: rgba(251, 182, 4, 0.04);
+  }
+
+  .service:hover .service-number {
+    text-shadow: 0 0 26px rgba(251, 182, 4, 0.42);
+  }
+
+  .site-header nav a {
+    position: relative;
+  }
+
+  .site-header nav a::after {
+    content: "";
+    position: absolute;
+    bottom: -7px;
+    left: 0;
+    width: 100%;
+    height: 1.5px;
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s var(--ease-expo);
+  }
+
+  .site-header nav a:hover::after {
+    transform: scaleX(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  .hero-cat-video {
+    display: none !important;
+  }
+  .hero-cat-fallback {
+    display: block !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .layer-stage,
+  .exact-layer.poster-motion:hover img,
+  .eyes-wide-grid button:hover img,
+  .gallery-grid button:hover img,
+  .poster:hover img,
+  .service:hover {
+    transform: none !important;
+  }
+}
